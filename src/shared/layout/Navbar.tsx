@@ -24,6 +24,7 @@ const navLinks = [
 	{ name: "Projects", href: "#projects" },
 	{ name: "Tech Stack", href: "#skills" },
 	{ name: "Experience", href: "#experience" },
+	{ name: "Community", href: "#community" },
 	{ name: "Education", href: "#education" },
 	{ name: "Contact", href: "#contact" },
 ];
@@ -85,7 +86,7 @@ export const Navbar = () => {
 		<nav
 			style={{ position: "fixed" }}
 			className={cn(
-				"top-0 w-full z-999 transition-all duration-300 ease-in-out px-6 py-4", // زودت z-[999] عشان تضمني انها فوق العناصر التانية
+				"top-0 w-full z-999 transition-all duration-300 ease-in-out px-6 py-4",
 				scrolled ?
 					"bg-slate-950/80 backdrop-blur-md border-b border-slate-800/50 shadow-lg"
 				:	"bg-transparent border-transparent",
@@ -144,9 +145,9 @@ export const Navbar = () => {
                 backdrop-blur-xl 
                 border-l border-white/10 
                 p-6                
-                pt-12          
+                pt-6          
               '>
-							<SheetHeader className='mb-8 flex justify-center items-center gap-4'>
+							<SheetHeader className='flex justify-center items-center gap-4'>
 								<SheetTitle>
 									<img
 										src='/logo.webp'
@@ -156,8 +157,8 @@ export const Navbar = () => {
 										className='w-8 h-8 object-contain'
 									/>
 								</SheetTitle>
-								<SheetDescription className='text-left text-sm text-slate-500'>
-									Explore the sections and options
+								<SheetDescription className='-my-2 text-slate-400 text-xs font-medium text-center'>
+									Discover my journey
 								</SheetDescription>
 							</SheetHeader>
 

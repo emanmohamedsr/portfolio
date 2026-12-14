@@ -3,11 +3,13 @@ import { Navbar } from "@/shared/layout/Navbar";
 import { HeroSection } from "./sections";
 import { BackgroundBeams } from "@/components/ui/background-beams";
 import { LoaderOne } from "@/components/ui/loader";
+import { SectionDivider } from "@/components/ui/SectionDivider";
 
 const About = lazy(() => import("./sections/About"));
 const Projects = lazy(() => import("./sections/Projects"));
 const Skills = lazy(() => import("./sections/Skills"));
 const Experiences = lazy(() => import("./sections/Experiences"));
+const Community = lazy(() => import("./sections/Community"));
 const Education = lazy(() => import("./sections/Education"));
 const Contact = lazy(() => import("./sections/Contact"));
 
@@ -35,6 +37,12 @@ const PortfolioPage = () => {
 
 				<Suspense fallback={<SectionLoader />}>
 					<Experiences />
+				</Suspense>
+
+				<SectionDivider />
+
+				<Suspense fallback={<SectionLoader />}>
+					<Community />
 				</Suspense>
 
 				<Suspense fallback={<SectionLoader />}>

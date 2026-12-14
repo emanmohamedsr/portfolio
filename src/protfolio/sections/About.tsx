@@ -40,17 +40,22 @@ const AboutSection = () => {
 
 						<p className='text-slate-300 text-lg leading-relaxed'>
 							I'm <span className='text-white font-medium'>Eman Soliman</span>,
-							a Front-End Developer specializing in React, Next.js, and
-							TypeScript. I turn designs into responsive, accessible web
-							applications that feel fast and polished.
+							a Computer Science graduate and Front-End Developer specializing in{" "}
+							<span className='text-cyan-400'>React</span>,{" "}
+							<span className='text-cyan-400'>Next.js</span>, and{" "}
+							<span className='text-cyan-400'>TypeScript</span>. I turn designs
+							into responsive web applications that feel fast and polished, with
+							complex client-side state, data fetching, and AI-powered features.
 						</p>
 
 						<p className='text-slate-400 text-base leading-relaxed'>
-						Beyond <span className='text-cyan-400'>React</span> and{" "}
-						<span className='text-cyan-400'>Next.js</span>, I work with
-						modern state management and Generative AI workflows with the
-						Vercel AI SDK. I care about clean code, accessibility,
-						and the small details that make an interface feel right.
+							Beyond the front end, I work with modern state management and
+							Generative AI workflows, I'm now
+							expanding into backend development with{" "}
+							<span className='text-cyan-400'>NestJS</span>{" "}
+							and mobile development with {" "} <span className='text-cyan-400'>React Native</span> through the ElWarsha
+							full-stack program. I care about clean code, accessibility, and
+							the small details that make an interface feel right.
 						</p>
 
 						<div className='flex justify-center md:justify-start gap-8 pt-4'>
