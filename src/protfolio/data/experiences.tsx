@@ -1,7 +1,59 @@
 import { images } from "../assets";
 import ExperienceCard from "../components/ExperienceCard";
 
-export default [
+export const professionalExperiences = [
+	// 1. ElWarsha Experience
+	{
+		title: "Oct 2026 - Present",
+		content: (
+			<ExperienceCard
+				role='Engineering Trainee, Full-Stack Program'
+				company='ElWarsha, Cohort 01'
+				companyUrl='https://www.linkedin.com/company/elwarsha-workshop'
+				date='Oct 2026 - Present · 3 mos'
+				location='Nitherlands (Remote)'
+				type='Training Program'
+				logo={images.elwarsha}
+				description={[
+					"Community-driven engineering workshop where trainees build real products with guidance from senior engineers. Cohort 01 started on the ElWarsha website through weekly end-to-end tasks submitted as mentor-reviewed pull requests, and is now working in teams on new projects.",
+					"Built a GitHub pull request tracking service in NestJS that reconciles student submissions with PRs through the GitHub API, using regex title matching and syncing states (draft, in_review, merged).",
+					"Designed REST endpoints with NestJS DTOs and ValidationPipe, with structured error handling for invalid input.",
+					"Developed React/TypeScript UI features (multi-step application form, task filtering, label picker) and wrote Vitest unit tests that mock HTTP calls by stubbing fetch.",
+				]}
+				skills={[
+					"NestJS",
+					"React",
+					"TypeScript",
+					"REST APIs",
+					"GitHub API",
+					"Vitest",
+				]}
+			/>
+		),
+	},
+	// 2. ITI Experience
+	{
+		title: "Jul 2024 - Sep 2024",
+		content: (
+			<ExperienceCard
+				role='Front-End Developer Intern'
+				company='Information Technology Institute (ITI)'
+				date='Jul 2024 - Sep 2024 · 3 mos'
+				location='El Mansoura, Egypt'
+				type='Internship'
+				logo={images.iti}
+				description={[
+					"Completed 150 hours of hands-on frontend training in React hooks, component lifecycles, and API integration.",
+					"Delivered 10+ practical tasks and a full-stack graduation project meeting strict industry-standard UI/UX requirements and deadlines.",
+				]}
+				skills={["React", "Hooks", "API Integration", "UI/UX"]}
+				certificateUrl='https://drive.google.com/file/d/1OPQnPg7RaLkpcu6m_YTQguo3RAncQT8s/view'
+			/>
+		),
+	},
+];
+
+export const communityExperiences = [
 	// 1. GDG Experience
 	{
 		title: "Dec 2024 - Sep 2025",
@@ -42,24 +94,6 @@ export default [
 			/>
 		),
 	},
-	// 3. ITI Experience
-	{
-		title: "Jul 2024 - Sep 2024",
-		content: (
-			<ExperienceCard
-				role='Front-End Developer Intern'
-				company='Information Technology Institute (ITI)'
-				date='Jul 2024 - Sep 2024. 3 mos'
-				location='El Mansoura, Egypt'
-				type='Internship (Remote)'
-				logo={images.iti}
-				description={[
-					"Completed 150 hours of intensive hands-on frontend engineering training, mastering React hooks, component lifecycles, and API integrations.",
-					"Delivered 10+ practical tasks and one full-stack graduation project with a cross-functional team, successfully meeting strict industry-standard UI/UX requirements and project deadlines.",
-				]}
-				skills={["React.js", "TypeScript", "JavaScript (ES6+)"]}
-				certificateUrl='https://drive.google.com/file/d/1OPQnPg7RaLkpcu6m_YTQguo3RAncQT8s/view'
-			/>
-		),
-	},
 ];
+
+export default professionalExperiences;

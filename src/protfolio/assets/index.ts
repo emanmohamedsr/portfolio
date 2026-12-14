@@ -1,3 +1,4 @@
+import elwarsha from "./images/elwarsha.webp";
 import iti from "./images/iti.webp";
 import icpc from "./images/icpc.webp";
 import gdg from "./images/gdg.webp";
@@ -11,6 +12,7 @@ import university from "./images/university.webp";
 import logocard from "./images/logocard.webp";
 
 export const images = {
+	elwarsha,
 	iti,
 	icpc,
 	gdg,
