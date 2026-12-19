@@ -40,22 +40,24 @@ const AboutSection = () => {
 
 						<p className='text-slate-300 text-lg leading-relaxed'>
 							I'm <span className='text-white font-medium'>Eman Soliman</span>,
-							a Computer Science graduate and Front-End Developer specializing in{" "}
+							a Full-Stack Developer and Computer Science graduate. I build web
+							applications end to end:{" "}
 							<span className='text-cyan-400'>React</span>,{" "}
 							<span className='text-cyan-400'>Next.js</span>, and{" "}
-							<span className='text-cyan-400'>TypeScript</span>. I turn designs
-							into responsive web applications that feel fast and polished, with
-							complex client-side state, data fetching, and AI-powered features.
+							<span className='text-cyan-400'>TypeScript</span> on the front end
+							and <span className='text-cyan-400'>NestJS</span> REST APIs on the
+							back end, with complex client-side state, data fetching, and
+							AI-powered features.
 						</p>
 
 						<p className='text-slate-400 text-base leading-relaxed'>
-							Beyond the front end, I work with modern state management and
-							Generative AI workflows, I'm now
-							expanding into backend development with{" "}
-							<span className='text-cyan-400'>NestJS</span>{" "}
-							and mobile development with {" "} <span className='text-cyan-400'>React Native</span> through the ElWarsha
-							full-stack program. I care about clean code, accessibility, and
-							the small details that make an interface feel right.
+							I also care about UI/UX design, from custom theming and branding
+							with <span className='text-cyan-400'>Figma</span> and code to
+							accessible, polished interfaces, and I work with Generative AI
+							workflows using the{" "}
+							<span className='text-cyan-400'>Vercel AI SDK</span> and{" "}
+							<span className='text-cyan-400'>Google Gemini</span>. I'm now
+							expanding into mobile development with React Native.
 						</p>
 
 						<div className='flex justify-center md:justify-start gap-8 pt-4'>
@@ -99,9 +101,10 @@ const AboutSection = () => {
 											decoding='async'
 											width='451'
 											height='397'
-											className='absolute inset-0 h-full w-full object-contain p-4'
-											alt='Eman Soliman Logo'
-											src={images.logocard}
+											className='absolute inset-0 h-full w-full object-contain'
+											alt='Eman Soliman profile picture'
+											// src={images.logocard}
+											src={images.me}
 											style={{
 												filter:
 													"drop-shadow(0px 0px 10px rgba(34, 211, 238, 0.3))",
@@ -116,7 +119,7 @@ const AboutSection = () => {
 											Eman Soliman
 										</span>
 										<span className='text-[10px] text-cyan-400 uppercase tracking-widest'>
-											Front-End Dev
+											Full-Stack Dev
 										</span>
 									</div>
 									<div className='h-8 w-8 rounded-full bg-cyan-500/10 flex items-center justify-center border border-cyan-500/30'>

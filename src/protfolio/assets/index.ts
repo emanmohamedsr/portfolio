@@ -10,6 +10,7 @@ import htmlDashboard from "./images/htmldashboard.webp";
 import sprintifai from "./images/sprintifai.webp";
 import university from "./images/university.webp";
 import logocard from "./images/logocard.webp";
+import me from "./images/me.webp";
 
 export const images = {
 	elwarsha,
@@ -24,4 +25,5 @@ export const images = {
 	sprintifai,
 	university,
 	logocard,
+	me,
 };
