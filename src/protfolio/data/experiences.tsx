@@ -11,14 +11,15 @@ export const professionalExperiences = [
 				company='ElWarsha, Cohort 01'
 				companyUrl='https://www.linkedin.com/company/elwarsha-workshop'
 				date='Oct 2026 - Present · 3 mos'
-				location='Nitherlands (Remote)'
+				location='Netherlands (Remote)'
 				type='Training Program'
 				logo={images.elwarsha}
 				description={[
-					"Community-driven engineering workshop where trainees build real products with guidance from senior engineers. Cohort 01 started on the ElWarsha website through weekly end-to-end tasks submitted as mentor-reviewed pull requests, and is now working in teams on new projects.",
+					"Contributed as a full-stack engineer to real products through weekly end-to-end tasks, submitted as pull requests and reviewed by senior engineers; now working in teams on new projects.",
 					"Built a GitHub pull request tracking service in NestJS that reconciles student submissions with PRs through the GitHub API, using regex title matching and syncing states (draft, in_review, merged).",
 					"Designed REST endpoints with NestJS DTOs and ValidationPipe, with structured error handling for invalid input.",
 					"Developed React/TypeScript UI features (multi-step application form, task filtering, label picker) and wrote Vitest unit tests that mock HTTP calls by stubbing fetch.",
+					"Took part in weekly progress check-ins and mock technical interviews covering JavaScript, React, NestJS, and Git.",
 				]}
 				skills={[
 					"NestJS",

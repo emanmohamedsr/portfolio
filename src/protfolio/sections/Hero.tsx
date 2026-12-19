@@ -28,8 +28,8 @@ export default function Hero() {
 							{" "}
 							Eman Soliman
 						</span>
-						. A Front-End Developer <br /> building responsive, accessible web
-						applications with React, Next.js, TypeScript, and AI workflows.
+						. A Full-Stack Developer <br /> building responsive, accessible web
+						applications with React, Next.js, NestJS, TypeScript, and AI workflows.
 					</p>
 
 					<motion.div
